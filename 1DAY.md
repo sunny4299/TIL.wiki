@@ -1,0 +1,20 @@
+프로그램 개발환경
+=============
+
+--JDK
+* jdk-6u24-windows-x64
+* jdk-7u80-windows-x64
+* jdk-8u201-windows-x64 (JAVA_HOME)
+  
+
+*  tomcat(8.5.41)
+*  Oracle 10g
+   -SQL_Developer 
+
+* STS (Springsource-tool-suite-3.9.8.RELEASE-e4.11.0)
+   
+* SVN(TortoiseSVN 1.12.0)
+
+* VScode(VSCodeUser-x64-1.34.0)
+
+node.js(10.16.0LTS)
