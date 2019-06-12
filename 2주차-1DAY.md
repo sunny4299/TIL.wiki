@@ -1,7 +1,7 @@
 1. TABLE 생성 
 DROP TABLE topic;
 
-### CREATE TABLE author (
+ CREATE TABLE author (
   aid NUMBER(11) NOT NULL,
   name varchar(10) DEFAULT NULL,
   city varchar(10) DEFAULT NULL,
