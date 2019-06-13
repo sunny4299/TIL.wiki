@@ -14,7 +14,7 @@ INSERT INTO  author  VALUES (1,'egoing','seoul',1),(2,'leezche','jeju',2),(3,'bl
 
 DROP TABLE PROFILE;
 
-CREATE TABLE  profile  (
+> CREATE TABLE  profile  (
   pid  NUMBER(11) NOT NULL,
   title  varchar(10) DEFAULT NULL,
   description varchar2(30),
