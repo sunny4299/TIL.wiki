@@ -3,8 +3,10 @@
 * TABLE 생성 
 DROP TABLE topic;
 
- CREATE TABLE author (
-  aid NUMBER(11) NOT NULL,
+>  CREATE TABLE author (
+>   aid NUMBER(11) NOT NULL,
+> 
+***
   name varchar(10) DEFAULT NULL,
   city varchar(10) DEFAULT NULL,
   profile_id VARCHAR2(11) DEFAULT NULL,
