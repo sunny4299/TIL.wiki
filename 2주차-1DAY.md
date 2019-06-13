@@ -4,17 +4,15 @@
 DROP TABLE topic;
 
 >  CREATE TABLE author (
->   aid NUMBER(11) NOT NULL,
-> 
-***
+   aid NUMBER(11) NOT NULL,
   name varchar(10) DEFAULT NULL,
   city varchar(10) DEFAULT NULL,
   profile_id VARCHAR2(11) DEFAULT NULL,
   PRIMARY KEY (aid)
 );
-INSERT INTO  author  VALUES (1,'egoing','seoul',1),(2,'leezche','jeju',2),(3,'blackdew','namhae',3);
+> INSERT INTO  author  VALUES (1,'egoing','seoul',1),(2,'leezche','jeju',2),(3,'blackdew','namhae',3);
 
-DROP TABLE PROFILE;
+> DROP TABLE PROFILE;
 
 > CREATE TABLE  profile  (
   pid  NUMBER(11) NOT NULL,
