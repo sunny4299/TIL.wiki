@@ -25,9 +25,13 @@ DROP TABLE topic;
 
 
 >DROP TABLE  topic;
+
 CREATE TABLE topic (
-  tid NUMBER(11) NOT NULL,
-  title varchar(45) DEFAULT NULL,
+ 
+ tid NUMBER(11) NOT NULL,
+  
+title varchar(45) DEFAULT NULL,
+
   author_id varchar(45) DEFAULT NULL,
   description varchar2(30),
   PRIMARY KEY (tid)
