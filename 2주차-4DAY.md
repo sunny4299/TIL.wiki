@@ -1,1 +1,9 @@
-A
+![캡처1](https://user-images.githubusercontent.com/44294662/59416991-6315df00-8e01-11e9-9959-3556fe314cc4.PNG)
+![캡처3](https://user-images.githubusercontent.com/44294662/59416994-64dfa280-8e01-11e9-8605-a114f6a4feea.PNG)
+![캡처4](https://user-images.githubusercontent.com/44294662/59416996-6610cf80-8e01-11e9-965a-4605b83774f9.PNG)
+![캡처5](https://user-images.githubusercontent.com/44294662/59417003-6741fc80-8e01-11e9-970e-ccd527563f42.PNG)
+![캡처6](https://user-images.githubusercontent.com/44294662/59417008-68732980-8e01-11e9-82e1-57104ee0023a.PNG)
+![캡처7](https://user-images.githubusercontent.com/44294662/59417012-6a3ced00-8e01-11e9-8f56-98ab4306eb76.PNG)
+![캡처8](https://user-images.githubusercontent.com/44294662/59417014-6b6e1a00-8e01-11e9-98d7-9118df4c6616.PNG)
+![캡처9](https://user-images.githubusercontent.com/44294662/59417018-6c9f4700-8e01-11e9-9b5e-2b570a31787d.PNG)
+![캡처10](https://user-images.githubusercontent.com/44294662/59417021-6dd07400-8e01-11e9-9fca-1ef69ad70685.PNG)
