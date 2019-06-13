@@ -24,14 +24,14 @@ DROP TABLE topic;
 
 
 
->DROP TABLE  topic;
+> DROP TABLE  topic;
 
-CREATE TABLE topic (
-  tid NUMBER(11) NOT NULL,
-  title varchar(45) DEFAULT NULL,
-  author_id varchar(45) DEFAULT NULL,
-  description varchar2(30),
-  PRIMARY KEY (tid)
+> CREATE TABLE topic (
+   tid NUMBER(11) NOT NULL,
+   title varchar(45) DEFAULT NULL,
+   author_id varchar(45) DEFAULT NULL,
+   description varchar2(30),
+   PRIMARY KEY (tid)
 );
 > INSERT INTO `topic` VALUES (1,'HTML','HTML is ...','1'),(2,'CSS','CSS is ...','2'),(3,'JavaScript','JavaScript is ..','1'),(4,'Database','Database is ...',NULL);
 
