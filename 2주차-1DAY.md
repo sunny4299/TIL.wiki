@@ -20,11 +20,11 @@ DROP TABLE topic;
   description varchar2(30),
   PRIMARY KEY ( pid )
 );
-INSERT INTO  profile  VALUES (1,'developer','developer is ...');,(2,'designer','designer is ..'),(3,'DBA','DBA is ...');
+>INSERT INTO  profile  VALUES (1,'developer','developer is ...');,(2,'designer','designer is ..'),(3,'DBA','DBA is ...');
 
 
 
-DROP TABLE  topic;
+>DROP TABLE  topic;
 CREATE TABLE topic (
   tid NUMBER(11) NOT NULL,
   title varchar(45) DEFAULT NULL,
@@ -32,7 +32,7 @@ CREATE TABLE topic (
   description varchar2(30),
   PRIMARY KEY (tid)
 );
- INTO `topic` VALUES (1,'HTML','HTML is ...','1'),(2,'CSS','CSS is ...','2'),(3,'JavaScript','JavaScript is ..','1'),(4,'Database','Database is ...',NULL);
+> INSERT INTO `topic` VALUES (1,'HTML','HTML is ...','1'),(2,'CSS','CSS is ...','2'),(3,'JavaScript','JavaScript is ..','1'),(4,'Database','Database is ...',NULL);
 
 create table author 
 
@@ -52,10 +52,11 @@ create table author
 3. 입사일자 <= '201906'      
 
                  
-  SELECT A2.DEPT_NAME, A1.USER_NAME, A3.SALARY
+>  SELECT A2.DEPT_NAME, A1.USER_NAME, A3.SALARY
     FROM E00_USER A1
          INNER JOIN E00_DEPT A2 on (A1.DEPT_CODE = A2.DEPT_CODE)
-         LEFT OUTER JOIN USER_SALARY A3 on (A1.USER_CODE = A3.USER_CODE AND A3.YYYYMM = TO_CHAR(ADD_MONTHS(TO_DATE('201906', 'YYYYMM'), -1), 'YYYYMM'))
+         LEFT OUTER JOIN USER_SALARY A3 on (A1.USER_CODE = A3.USER_CODE AND A3.YYYYMM = 
+ TO_CHAR(ADD_MONTHS(TO_DATE('201906', 'YYYYMM'), -1), 'YYYYMM'))
    WHERE SUBSTR(A1.JOIN_DATE, 1, 6) <= '201906'
      AND CASE
     WHEN NVL(SUBSTR(A1.RETIRE_DATE, 1, 6), '999912') >= '201906' THEN 'Y'
