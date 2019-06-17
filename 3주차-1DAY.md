@@ -12,4 +12,4 @@
 * 서버단위 라이선스 
 * Evaluation, Developer, Enterprise
 * 평가용(1개월), 개발용(유지보수기한), 운영용(제한없음)
-* www.realgrid.com에서 라이선스 요
+* www.realgrid.com 에서 라이선스 요
