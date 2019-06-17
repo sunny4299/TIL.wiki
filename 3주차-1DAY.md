@@ -1,15 +1,15 @@
-REALGRID
-프론트 - 앤드용 웹 그리드 컴포넌트
-RealGridJS : HTML 기반 Javascriptrt
-RealGrid + : Adobe Flash player 기반 ActionScript
+1. REALGRID
+* 프론트 - 앤드용 웹 그리드 컴포넌트
+* RealGridJS : HTML 기반 Javascriptrt
+* RealGrid + : Adobe Flash player 기반 ActionScript
 
-CANVAS
-RealGridJS는 HTML5 Canvas 사용
-SVG vs CANVAS
-SVG나 DOM기반 그리드 컴퓨넌트에 비해 뛰어난 성능 
+2. CANVAS
+* RealGridJS는 HTML5 Canvas 사용
+* SVG vs CANVAS
+* SVG나 DOM기반 그리드 컴퓨넌트에 비해 뛰어난 성능 
 
-LICENSE
-서버단위 라이선스 
-Evaluation, Developer, Enterprise
-평가용(1개월), 개발용(유지보수기한), 운영용(제한없음)
-www.realgrid.com에서 라이선스 요
+3. LICENSE
+* 서버단위 라이선스 
+* Evaluation, Developer, Enterprise
+* 평가용(1개월), 개발용(유지보수기한), 운영용(제한없음)
+* www.realgrid.com에서 라이선스 요
