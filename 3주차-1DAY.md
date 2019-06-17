@@ -17,7 +17,6 @@
 * demo.realgrid.com
 
  4. A6 RealGrid에 데이터 넣기
-  
    ### 데이터행 배열 객체를 생성하고 데이터를 입력한다.
    var data = [
      {field1: "value1", field2:"value2"};
