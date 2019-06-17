@@ -5,8 +5,7 @@
        $("<b>hello</b>" ).appendTo( "body" );
      * 숫자 구문 
       parseInt("123") = 123
-  
-   ***
+ 
    ***
    2.  [http://api.jquery.com/on/](http://api.jquery.com/on/)
 
