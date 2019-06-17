@@ -15,3 +15,11 @@
 * www.realgrid.com 에서 라이선스 
 
 * demo.realgrid.com
+
+4. A6 RealGrid에 데이터 넣기
+   var data = [
+     {field1: "value1", field2:"value2"};
+   ];
+   setRow()함수로 LocalDataProvider에 원본 데이터를 입력한다.
+       dataProvider.setRows(data);
+   
