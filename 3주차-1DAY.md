@@ -16,7 +16,7 @@
 
 * demo.realgrid.com
 
-### 4. A6 RealGrid에 데이터 넣기
+# 4. A6 RealGrid에 데이터 넣기
   
   var data = [
      {field1: "value1", field2:"value2"};
