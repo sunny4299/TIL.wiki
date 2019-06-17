@@ -18,10 +18,10 @@
 
  4. A6 RealGrid에 데이터 넣기
   
-###
-  var data = [
+   ### 데이터행 배열 객체를 생성하고 데이터를 입력한다.
+   var data = [
      {field1: "value1", field2:"value2"};
    ];
-   setRow()함수로 LocalDataProvider에 원본 데이터를 입력한다.
+   ### setRow()함수로 LocalDataProvider에 원본 데이터를 입력한다.
        dataProvider.setRows(data);
    
