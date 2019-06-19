@@ -6,4 +6,4 @@
 
 ***
 * **criteria**
-* **function() **
+* **function()**
