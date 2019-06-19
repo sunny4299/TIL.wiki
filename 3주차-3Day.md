@@ -8,24 +8,24 @@
 * **function()**
 
 ```c
-var columns = [{
+     var columns = [{
         name: "col0",
         fieldName: "field0",
         header : {
             text: "구분"
         },
         width : 60,
-        dynamicStyles: [{
-            criteria: "value = '개인'",
-            styles: {
-                background: "#ffff0000"
+        dynamicStyles: function(grid, index, value) { 
+            if (value == "개인") {
+                return {
+                    background:"#ffff0000"
+                };
+            } else if (value == "사업") {
+                return {
+                    background:"#ff0000ff"
+                };
             }
-        }, {
-            criteria: "value = '사업'",
-            styles: {
-                background: "#ff0000ff"
-            }
-        }]
+        }   
     }, {   
     ..생략.. 
     }];
